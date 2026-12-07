@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>Seja testador</title>
+  <meta name="description" content="Ajude a lançar o app na Google Play: vire testador em 3 passos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" id="favicon" href="img/sensei-timer.png">
+</head>
+<body>
+  <main class="wrap">
+    <header class="topo">
+      <img id="icone" class="icone" src="" alt="" width="72" height="72">
+      <p class="sobretitulo" id="nome-app">Carregando…</p>
+      <h1>SEJA UM TESTADOR</h1>
+      <p class="sub">
+        Estamos lançando o app na Google Play e precisamos da sua ajuda.
+        São <strong>3 passos rápidos</strong>, feitos com a sua conta Google (Gmail).
+        Não precisa esperar aprovação.
+      </p>
+      <div class="progresso" aria-live="polite">
+        <div class="barra"><span id="barra"></span></div>
+        <p id="progresso-texto">0 de 3 passos feitos</p>
+      </div>
+    </header>
+
+    <ol class="passos">
+      <li class="passo" data-passo="1">
+        <div class="cab">
+          <span class="num">1</span>
+          <h2>Entre no grupo de testadores</h2>
+        </div>
+        <div class="corpo">
+          <p>Abra o grupo e toque em <strong>“Participar do grupo”</strong>. A entrada é liberada na hora.</p>
+          <p class="dica">Se pedir, entre com a sua conta Google. Use a mesma conta da sua TV ou celular.</p>
+          <a class="botao" id="link-grupo" target="_blank" rel="noopener noreferrer">ENTRAR NO GRUPO <span aria-hidden="true">↗</span></a>
+        </div>
+      </li>
+
+      <li class="passo" data-passo="2">
+        <div class="cab">
+          <span class="num">2</span>
+          <h2>Aceite o convite de teste</h2>
+        </div>
+        <div class="corpo">
+          <p>Com a mesma conta Google, toque em <strong>“Torne-se um testador”</strong>.</p>
+          <p class="dica">Se aparecer que o app não foi encontrado, espere alguns minutos depois do passo 1 e tente de novo.</p>
+          <a class="botao" id="link-convite" target="_blank" rel="noopener noreferrer">ACEITAR CONVITE <span aria-hidden="true">↗</span></a>
+        </div>
+      </li>
+
+      <li class="passo" data-passo="3">
+        <div class="cab">
+          <span class="num">3</span>
+          <h2>Instale o app</h2>
+        </div>
+        <div class="corpo">
+          <p>Instale o <strong id="nome-loja">app</strong> pela Google Play <span id="dispositivos"></span>, usando a mesma conta.</p>
+          <p class="dica">Na TV: abra a Google Play, procure pelo nome do app e toque em Instalar.</p>
+          <a class="botao" id="link-loja" target="_blank" rel="noopener noreferrer">ABRIR NA GOOGLE PLAY <span aria-hidden="true">↗</span></a>
+        </div>
+      </li>
+    </ol>
+
+    <section class="aviso">
+      <p class="aviso-titulo">IMPORTANTE</p>
+      <p>
+        Mantenha o app instalado por pelo menos <strong><span id="dias">14</span> dias</strong>.
+        É uma regra da Google Play para liberar o lançamento. Não precisa usar todos os dias,
+        mas abrir de vez em quando ajuda muito.
+      </p>
+    </section>
+
+    <section class="pronto" id="pronto" hidden>
+      <p class="pronto-titulo">TUDO CERTO, OBRIGADO!</p>
+      <p>Você já é testador. Agora é só manter o app instalado.</p>
+    </section>
+
+    <footer class="rodape">
+      <p id="rodape-grupo"></p>
+      <p id="rodape-contato"></p>
+      <button type="button" class="recomecar" id="recomecar">Recomeçar os passos</button>
+    </footer>
+  </main>
+
+  <noscript><p class="erro">Ative o JavaScript para ver os links.</p></noscript>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
