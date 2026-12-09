@@ -7,15 +7,15 @@ window.TESTADORES_CONFIG = {
 
   apps: {
     "sensei-timer-tv": {
-      nome: "Sensei Timer TV",
-      nomeNaLoja: "Sensei Timer",
+      nome: "Timer Sensei TV",
+      nomeNaLoja: "Timer Sensei",
       icone: "img/sensei-timer.png",
       pacote: "br.com.senseitimer.tv",
       // Grupo Google aberto ("qualquer pessoa pode participar"),
       // ligado como lista de testadores no "Teste fechado - Alpha".
       grupoUrl: "https://groups.google.com/g/sensei-timer-testadores",
       grupoEmail: "sensei-timer-testadores@googlegroups.com",
-      dispositivos: "na sua TV Android / Google TV ou no celular",
+      dispositivos: "na sua TV (Android TV, Google TV ou TV Box com Google Play)",
       dias: 14,
       contato: "contato@senseitimer.com.br",
     },
